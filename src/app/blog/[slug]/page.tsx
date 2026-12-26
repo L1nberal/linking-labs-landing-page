@@ -44,7 +44,7 @@ export default async function PostPage({ params }: Props) {
   return (
     <>
       <article>
-        <header className="band sun">
+        <header className="band intro">
           <div className="in">
             <h1>{post.title}</h1>
             <p className="lead">{post.description}</p>

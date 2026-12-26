@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { ContactEmail } from "@/components/ContactEmail";
 import { TextPage } from "@/components/TextPage";
-import { formatDate, GA_ID, OPERATOR, PRIVACY_UPDATED, WEDLY_URL } from "@/lib/site";
+import { formatDate, GA_ID, OFFICE_TOOLS_URL, OPERATOR, POLYGLOT_URL, PRIVACY_UPDATED, WEDLY_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Chính sách quyền riêng tư",
@@ -17,9 +17,9 @@ export default function PrivacyPage() {
       lead={`Áp dụng cho trang linking-labs.site, do ${OPERATOR} vận hành. Cập nhật lần cuối: ${formatDate(PRIVACY_UPDATED)}.`}
     >
       <p>
-        Wedly và Polyglot có chính sách riêng, vì hai ứng dụng này xử lý nhiều dữ liệu hơn:{" "}
-        <a href={`${WEDLY_URL}/bao-mat`}>chính sách của Wedly</a> và{" "}
-        <a href="https://polyglotta.linking-labs.site/vi/privacy">chính sách của Polyglot</a>.
+        Mỗi ứng dụng có chính sách riêng, vì các ứng dụng xử lý nhiều dữ liệu hơn trang này:{" "}
+        <a href={`${WEDLY_URL}/bao-mat`}>Wedly</a>, <a href={`${POLYGLOT_URL}/privacy`}>Polyglot</a> và{" "}
+        <a href={`${OFFICE_TOOLS_URL}/quyen-rieng-tu`}>Office Tools</a>.
       </p>
 
       <h2>Dữ liệu được xử lý</h2>

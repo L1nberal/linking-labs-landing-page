@@ -17,6 +17,7 @@ const WEDLY_PATHS = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  images: { qualities: [75, 90] },
   async redirects() {
     return WEDLY_PATHS.map((source) => ({
       source,

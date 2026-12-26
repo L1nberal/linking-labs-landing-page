@@ -11,10 +11,10 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   return (
     <>
-      <div className="band sun">
+      <div className="band intro">
         <div className="in">
           <h1>Bài viết</h1>
-          <p className="lead">Hướng dẫn thực tế về hai việc mà ứng dụng của chúng tôi phục vụ: làm thiệp cưới và học ngoại ngữ.</p>
+          <p className="lead">Chuyện làm thiệp cưới và chuyện học ngoại ngữ, viết để đọc xong là làm theo được.</p>
         </div>
       </div>
       <div className="band">

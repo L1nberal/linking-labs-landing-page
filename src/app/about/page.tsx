@@ -1,41 +1,35 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TextPage } from "@/components/TextPage";
-import { POLYGLOT_URL, WEDLY_URL } from "@/lib/site";
+import { OFFICE_TOOLS_URL, POLYGLOT_URL, WEDLY_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Giới thiệu",
-  description: "Linking Labs là nơi phát triển Wedly và Polyglot, hai ứng dụng web nhỏ làm tại Việt Nam.",
+  description: "Linking Labs làm Wedly, Polyglot, Office Tools và game EZ Sport tại Việt Nam.",
   alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {
   return (
-    <TextPage
-      title="Về Linking Labs"
-      lead="Linking Labs phát triển các ứng dụng web nhỏ tại Việt Nam. Mỗi ứng dụng tập trung làm tốt một việc."
-    >
-      <h2>Chúng tôi đang làm gì</h2>
+    <TextPage title="Về Linking Labs" lead="Linking Labs làm web nhỏ ở Việt Nam. Mỗi trang lo một việc, mở trình duyệt là dùng.">
       <p>
-        <a href={WEDLY_URL}>Wedly</a> giúp các cặp đôi tự làm thiệp cưới mà không cần biết thiết kế. Bạn chọn mẫu,
-        sửa nội dung, rồi gửi link hoặc mã QR cho khách. Bạn có thể thiết kế thử trước khi đăng nhập.
+        <a href={WEDLY_URL}>Wedly</a> để làm thiệp cưới. Chọn mẫu, sửa chữ, gửi link hoặc mã QR cho khách. Thiết kế thử
+        thì chưa cần đăng nhập.
       </p>
       <p>
-        <a href={POLYGLOT_URL}>Polyglot</a> dành cho người học tiếng Anh hoặc tiếng Trung. Ứng dụng giải thích từ
-        trong đúng câu bạn đang đọc, rồi giúp bạn ôn lại bằng thẻ ghi nhớ.
+        <a href={POLYGLOT_URL}>Polyglot</a> để học từ tiếng Anh, tiếng Trung từ chính bài mình đọc, rồi ôn lại bằng thẻ.
       </p>
-      <h2>Cách chúng tôi làm</h2>
-      <ul>
-        <li><strong>Viết cho người Việt trước.</strong> Cả hai ứng dụng đều có giao diện tiếng Việt đầy đủ dấu.</li>
-        <li><strong>Chạy trên trình duyệt.</strong> Bạn không phải cài đặt gì, dùng điện thoại hay máy tính đều được.</li>
-        <li><strong>Nói rõ về dữ liệu.</strong> Mỗi trang đều có chính sách quyền riêng tư riêng, ghi những gì trang đó thu thập.</li>
-      </ul>
+      <p>
+        <a href={OFFICE_TOOLS_URL}>Office Tools</a> để đổi file PDF, Word, Markdown, tạo mã QR và tách nền ảnh. Miễn phí,
+        không cần tài khoản.
+      </p>
+      <p>EZ Sport là game 3D có cầu lông, bóng bàn và pickleball ở Đà Nẵng. Game đang làm, chưa mở.</p>
       <h2>Về các bài viết</h2>
       <p>
-        <Link href="/blog">Mục bài viết</Link> chia sẻ cách làm thiệp cưới và học ngoại ngữ. Trong bài có thể nhắc
-        đến ứng dụng của chính chúng tôi, nhưng các hướng dẫn vẫn dùng được khi bạn chọn công cụ khác.
+        Một số <Link href="/blog">bài viết</Link> có nhắc tới Wedly và Polyglot vì đó là đồ nhà làm. Cách làm trong bài vẫn
+        dùng được với công cụ khác.
       </p>
-      <p>Bạn thấy chỗ nào sai hoặc muốn góp ý? Hãy xem <Link href="/contact">trang liên hệ</Link>.</p>
+      <p>Thấy chỗ nào sai thì <Link href="/contact">viết cho tụi mình</Link>.</p>
     </TextPage>
   );
 }
