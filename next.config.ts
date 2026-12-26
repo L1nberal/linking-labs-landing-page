@@ -12,11 +12,14 @@ const WEDLY_PATHS = [
   "/dang-nhap",
   "/dieu-khoan",
   "/bao-mat",
-  "/en/:path*",
+  // Wedly's only other English page. This site uses the rest of /en itself.
+  "/en/templates",
 ];
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Each language has its own root layout, so the 404 page needs one of its own.
+  experimental: { globalNotFound: true },
   images: { qualities: [75, 90] },
   async redirects() {
     return WEDLY_PATHS.map((source) => ({

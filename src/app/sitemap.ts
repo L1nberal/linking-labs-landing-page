@@ -1,15 +1,19 @@
 import type { MetadataRoute } from "next";
-import { POSTS } from "@/lib/posts";
+import { languages, PAGES } from "@/lib/i18n";
+import { postPath, POSTS } from "@/lib/posts";
 import { PRIVACY_UPDATED, SITE_URL } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const newest = POSTS[0].date;
-  return [
-    { url: SITE_URL, lastModified: newest },
-    { url: `${SITE_URL}/blog`, lastModified: newest },
-    ...POSTS.map((post) => ({ url: `${SITE_URL}/blog/${post.slug}`, lastModified: post.date })),
-    { url: `${SITE_URL}/about` },
-    { url: `${SITE_URL}/contact` },
-    { url: `${SITE_URL}/privacy`, lastModified: PRIVACY_UPDATED },
-  ];
+  const posts = [...POSTS.vi, ...POSTS.en];
+  const dates = new Map(posts.map((post) => [postPath(post), post.date]));
+  const newest = posts.map((post) => post.date).sort().at(-1)!;
+  for (const path of ["/", "/en", "/blog", "/en/blog"]) dates.set(path, newest);
+  for (const path of ["/privacy", "/en/privacy"]) dates.set(path, PRIVACY_UPDATED);
+  return PAGES.flatMap((page) =>
+    [page.vi, page.en].map((path) => ({
+      url: SITE_URL + path,
+      lastModified: dates.get(path),
+      alternates: { languages: languages(page, SITE_URL) },
+    })),
+  );
 }

@@ -1,13 +1,9 @@
-import type { Metadata } from "next";
 import { ContactEmail } from "@/components/ContactEmail";
 import { TextPage } from "@/components/TextPage";
+import { pageMeta } from "@/lib/i18n";
 import { formatDate, GA_ID, OFFICE_TOOLS_URL, OPERATOR, POLYGLOT_URL, PRIVACY_UPDATED, WEDLY_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Chính sách quyền riêng tư",
-  description: "Trang linking-labs.site xử lý dữ liệu gì, để làm gì và bạn có những quyền nào.",
-  alternates: { canonical: "/privacy" },
-};
+export const metadata = pageMeta("vi", "/privacy", "Chính sách quyền riêng tư", "Trang linking-labs.site xử lý dữ liệu gì, để làm gì và bạn có những quyền nào.");
 
 // Update this page before adding ads, forms or any other tracking to the site.
 export default function PrivacyPage() {

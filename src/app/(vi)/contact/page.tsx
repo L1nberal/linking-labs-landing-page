@@ -1,13 +1,9 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ContactEmail } from "@/components/ContactEmail";
 import { TextPage } from "@/components/TextPage";
+import { pageMeta } from "@/lib/i18n";
 
-export const metadata: Metadata = {
-  title: "Liên hệ",
-  description: "Cách liên hệ Linking Labs để báo lỗi, góp ý hoặc gửi yêu cầu về dữ liệu cá nhân.",
-  alternates: { canonical: "/contact" },
-};
+export const metadata = pageMeta("vi", "/contact", "Liên hệ", "Cách liên hệ Linking Labs để báo lỗi, góp ý hoặc gửi yêu cầu về dữ liệu cá nhân.");
 
 export default function ContactPage() {
   return (

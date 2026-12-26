@@ -1,13 +1,9 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { TextPage } from "@/components/TextPage";
+import { pageMeta } from "@/lib/i18n";
 import { OFFICE_TOOLS_URL, POLYGLOT_URL, WEDLY_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Giới thiệu",
-  description: "Linking Labs làm Polyglot, Office Tools, game EZ Sport và Wedly tại Việt Nam.",
-  alternates: { canonical: "/about" },
-};
+export const metadata = pageMeta("vi", "/about", "Giới thiệu", "Linking Labs làm web nhỏ ở Việt Nam: Polyglot để học từ vựng, Office Tools để đổi file, game EZ Sport và Wedly để làm thiệp cưới online.");
 
 export default function AboutPage() {
   return (
