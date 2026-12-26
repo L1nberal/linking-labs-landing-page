@@ -46,7 +46,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <Link className="brand" href="/">{SITE_NAME}</Link>
             <nav aria-label="Điều hướng chính">
               <ul>
-                <li><Link href="/#wedly">Ứng dụng</Link></li>
+                <li><Link href="/#polyglot">Ứng dụng</Link></li>
                 <li><Link href="/blog">Bài viết</Link></li>
                 <li><Link href="/about">Giới thiệu</Link></li>
                 <li><Link href="/contact">Liên hệ</Link></li>

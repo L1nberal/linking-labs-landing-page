@@ -41,35 +41,10 @@ export default function HomePage() {
         <div className="in">
           <h1>Mấy trang web nhỏ, dùng được việc.</h1>
           <p>
-            Cưới thì cần <a href="#wedly">thiệp</a>, đọc tiếng Anh thì vướng <a href="#polyglot">từ mới</a>, đi làm thì
-            gặp <a href="#office-tools">file PDF</a>. Mỗi thứ tụi mình làm một trang riêng. Còn{" "}
+            Đọc tiếng Anh thì vướng <a href="#polyglot">từ mới</a>, đi làm thì gặp <a href="#office-tools">file PDF</a>,
+            cưới thì cần <a href="#wedly">thiệp</a>. Mỗi thứ tụi mình làm một trang riêng. Còn{" "}
             <a href="#ez-sport">game đánh cầu</a> thì làm vì thích.
           </p>
-        </div>
-      </section>
-
-      <section id="wedly" className="app">
-        <div className="in">
-          <header>
-            <h2>Wedly</h2>
-            <p>
-              Làm thiệp cưới rồi gửi bằng link. Khách bấm vào là thấy ngày giờ, bản đồ, đếm ngược. Muốn in thì tải ảnh
-              về.
-            </p>
-            <a href={WEDLY_URL}>Vào Wedly làm thiệp</a>
-          </header>
-          <ul className="cards">
-            {CARDS.map((card) => (
-              <li key={card.art}>
-                <a href={`${WEDLY_URL}/mau-thiep-cuoi/${card.slug}`}>
-                  <span className="card" style={{ backgroundImage: `url(/wedly/${card.art}.svg)`, color: card.color }}>
-                    {card.couple[0]} <i>và</i> {card.couple[1]}
-                  </span>
-                  {card.name}
-                </a>
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
 
@@ -131,6 +106,31 @@ export default function HomePage() {
               <figcaption>Xe cá viên chiên và trà tắc trong khuôn viên</figcaption>
             </figure>
           </div>
+        </div>
+      </section>
+
+      <section id="wedly" className="app">
+        <div className="in">
+          <header>
+            <h2>Wedly</h2>
+            <p>
+              Làm thiệp cưới rồi gửi bằng link. Khách bấm vào là thấy ngày giờ, bản đồ, đếm ngược. Muốn in thì tải ảnh
+              về.
+            </p>
+            <a href={WEDLY_URL}>Vào Wedly làm thiệp</a>
+          </header>
+          <ul className="cards">
+            {CARDS.map((card) => (
+              <li key={card.art}>
+                <a href={`${WEDLY_URL}/mau-thiep-cuoi/${card.slug}`}>
+                  <span className="card" style={{ backgroundImage: `url(/wedly/${card.art}.svg)`, color: card.color }}>
+                    {card.couple[0]} <i>và</i> {card.couple[1]}
+                  </span>
+                  {card.name}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

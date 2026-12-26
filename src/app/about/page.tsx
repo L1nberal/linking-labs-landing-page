@@ -5,17 +5,13 @@ import { OFFICE_TOOLS_URL, POLYGLOT_URL, WEDLY_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Giới thiệu",
-  description: "Linking Labs làm Wedly, Polyglot, Office Tools và game EZ Sport tại Việt Nam.",
+  description: "Linking Labs làm Polyglot, Office Tools, game EZ Sport và Wedly tại Việt Nam.",
   alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {
   return (
     <TextPage title="Về Linking Labs" lead="Linking Labs làm web nhỏ ở Việt Nam. Mỗi trang lo một việc, mở trình duyệt là dùng.">
-      <p>
-        <a href={WEDLY_URL}>Wedly</a> để làm thiệp cưới. Chọn mẫu, sửa chữ, gửi link hoặc mã QR cho khách. Thiết kế thử
-        thì chưa cần đăng nhập.
-      </p>
       <p>
         <a href={POLYGLOT_URL}>Polyglot</a> để học từ tiếng Anh, tiếng Trung từ chính bài mình đọc, rồi ôn lại bằng thẻ.
       </p>
@@ -24,6 +20,10 @@ export default function AboutPage() {
         không cần tài khoản.
       </p>
       <p>EZ Sport là game 3D có cầu lông, bóng bàn và pickleball ở Đà Nẵng. Game đang làm, chưa mở.</p>
+      <p>
+        <a href={WEDLY_URL}>Wedly</a> để làm thiệp cưới. Chọn mẫu, sửa chữ, gửi link hoặc mã QR cho khách. Thiết kế thử
+        thì chưa cần đăng nhập.
+      </p>
       <h2>Về các bài viết</h2>
       <p>
         Một số <Link href="/blog">bài viết</Link> có nhắc tới Wedly và Polyglot vì đó là đồ nhà làm. Cách làm trong bài vẫn

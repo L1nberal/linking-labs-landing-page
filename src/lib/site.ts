@@ -1,7 +1,7 @@
 export const SITE_URL = "https://linking-labs.site";
 export const SITE_NAME = "Linking Labs";
 export const SITE_DESCRIPTION =
-  "Mấy trang web nhỏ của Linking Labs: làm thiệp cưới (Wedly), học từ vựng (Polyglot), đổi file PDF và Word (Office Tools), chơi cầu lông (EZ Sport).";
+  "Mấy trang web nhỏ của Linking Labs: học từ vựng (Polyglot), đổi file PDF và Word (Office Tools), chơi cầu lông (EZ Sport), làm thiệp cưới (Wedly).";
 
 /** Who runs the site, as named in the privacy policy. */
 export const OPERATOR = "Linking Labs";
@@ -18,10 +18,10 @@ export const OFFICE_TOOLS_URL = "https://office-tools.linking-labs.site/vi";
 
 /** Apps in the order they appear on the home page; `url: null` means not public yet. */
 export const PRODUCTS = [
-  { id: "wedly", name: "Wedly", url: WEDLY_URL },
   { id: "polyglot", name: "Polyglot", url: POLYGLOT_URL },
   { id: "office-tools", name: "Office Tools", url: OFFICE_TOOLS_URL },
   { id: "ez-sport", name: "EZ Sport", url: null },
+  { id: "wedly", name: "Wedly", url: WEDLY_URL },
 ];
 
 export function formatDate(iso: string) {

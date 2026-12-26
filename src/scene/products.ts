@@ -303,8 +303,8 @@ function sports() {
   return g;
 }
 
-/** In page order: Wedly, Polyglot, Office Tools, EZ Sport. */
+/** In page order: Polyglot, Office Tools, EZ Sport, Wedly. */
 export function buildProducts(make: MakeCanvas, fontFamily: string) {
   font = fontFamily;
-  return [wedding(make), flashcards(make), documents(make), sports()];
+  return [flashcards(make), documents(make), sports(), wedding(make)];
 }
