@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { TextPage } from "@/components/TextPage";
 import { pageMeta } from "@/lib/i18n";
-import { OFFICE_TOOLS_URL, POLYGLOT_URL, WEDLY_URL } from "@/lib/site";
+import { EZ_SPORT_URL, OFFICE_TOOLS_URL, POLYGLOT_URL, WEDLY_URL } from "@/lib/site";
 
 export const metadata = pageMeta("vi", "/about", "Giới thiệu", "Linking Labs làm web nhỏ ở Việt Nam: Polyglot để học từ vựng, Office Tools để đổi file, game EZ Sport và Wedly để làm thiệp cưới online.");
 
@@ -15,7 +15,10 @@ export default function AboutPage() {
         <a href={OFFICE_TOOLS_URL}>Office Tools</a> để đổi file PDF, Word, Markdown, tạo mã QR và tách nền ảnh. Miễn phí,
         không cần tài khoản.
       </p>
-      <p>EZ Sport là game 3D có cầu lông, bóng bàn và pickleball ở Đà Nẵng. Game đang làm, chưa mở.</p>
+      <p>
+        <a href={EZ_SPORT_URL}>EZ Sport</a> là game 3D đặt ở Đà Nẵng, chơi ngay trên trình duyệt. Cầu lông đã mở, bóng bàn và
+        pickleball mở sau.
+      </p>
       <p>
         <a href={WEDLY_URL}>Wedly</a> để làm thiệp cưới. Chọn mẫu, sửa chữ, gửi link hoặc mã QR cho khách. Thiết kế thử
         thì chưa cần đăng nhập.

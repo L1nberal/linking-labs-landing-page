@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { TextPage } from "@/components/TextPage";
 import { pageMeta } from "@/lib/i18n";
-import { OFFICE_TOOLS_EN_URL, POLYGLOT_EN_URL, WEDLY_URL } from "@/lib/site";
+import { EZ_SPORT_URL, OFFICE_TOOLS_EN_URL, POLYGLOT_EN_URL, WEDLY_URL } from "@/lib/site";
 
 export const metadata = pageMeta(
   "en",
@@ -21,7 +21,10 @@ export default function AboutPage() {
         <a href={OFFICE_TOOLS_EN_URL}>Office Tools</a> converts PDF, Word and Markdown files, makes QR codes and removes
         image backgrounds. It’s free and needs no account.
       </p>
-      <p>EZ Sport is a 3D game with badminton, table tennis and pickleball, set in Đà Nẵng. We’re still building it, so it isn’t open yet.</p>
+      <p>
+        <a href={EZ_SPORT_URL} hrefLang="vi">EZ Sport</a> is a 3D game set in Đà Nẵng that you play in the browser. Badminton is
+        open; table tennis and pickleball come later. The game is in Vietnamese.
+      </p>
       <p>
         <a href={`${WEDLY_URL}/en`}>Wedly</a> makes wedding invitations. Choose a template, change the words, then send
         guests a link or a QR code. You can try a design without signing in.

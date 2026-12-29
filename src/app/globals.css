@@ -45,7 +45,6 @@ nav a:hover{text-decoration:underline}
 .last{--bg:#c81e2b;--fg:#fff}
 .app header{display:grid;gap:10px;justify-items:start;max-width:34rem}
 .app h2{font:700 clamp(1.9rem,3.2vw,2.7rem)/1.15 var(--display)}
-.app small{font:400 1.0625rem/1.4 var(--font-body),sans-serif;color:#ffd75e;margin-left:.4em}
 .app header>a{font-weight:700;padding-block:8px}
 .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px 72px;align-items:start}
 .split figure{max-width:380px;justify-self:end}

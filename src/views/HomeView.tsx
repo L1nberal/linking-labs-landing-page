@@ -6,7 +6,7 @@ import { ContactEmail } from "@/components/ContactEmail";
 import { homeUrl, type Lang } from "@/lib/i18n";
 import { postPath, POSTS } from "@/lib/posts";
 import {
-  OFFICE_TOOLS_EN_URL, OFFICE_TOOLS_URL, POLYGLOT_EN_URL, POLYGLOT_URL, SITE_DESCRIPTION, SITE_NAME, SITE_URL, WEDLY_URL,
+  EZ_SPORT_URL, OFFICE_TOOLS_EN_URL, OFFICE_TOOLS_URL, POLYGLOT_EN_URL, POLYGLOT_URL, SITE_DESCRIPTION, SITE_NAME, SITE_URL, WEDLY_URL,
 } from "@/lib/site";
 
 const jsonLd = (lang: Lang) => ({
@@ -31,7 +31,7 @@ type Text = {
   to: string;
   polyglot: { text: string; url: string; link: string; alt: string };
   tools: { text: string; url: string; link: string; list: { from: string; to: string; path: string }[] };
-  sport: { soon: string; text: string; match: [string, string]; character: [string, string]; campus: [string, string] };
+  sport: { text: string; link: string; match: [string, string]; character: [string, string]; campus: [string, string] };
   wedly: { text: string; url: string; link: string; and: string };
   articles: { title: string; text: string };
   last: string;
@@ -68,8 +68,8 @@ const TEXT: Record<Lang, Text> = {
       ],
     },
     sport: {
-      soon: "sắp ra mắt",
-      text: "Game 3D chơi trên trình duyệt, đặt ở Đà Nẵng. Có cầu lông, bóng bàn, pickleball, có Cầu Rồng và cả xe cá viên chiên. Cầu lông sẽ mở trước.",
+      text: "Game 3D chơi ngay trên trình duyệt, đặt ở Đà Nẵng, có Cầu Rồng và cả xe cá viên chiên. Cầu lông đã mở, đánh đơn hay đánh đôi với máy đều được. Bóng bàn và pickleball mở sau.",
+      link: "Vào EZ Sport đánh cầu",
       match: ["Trận cầu lông đánh đơn với máy trong nhà thi đấu, ngoài cửa kính là Cầu Rồng", "Đánh đơn với máy"],
       character: ["Màn hình chọn kiểu tóc và nón cho nhân vật, nhân vật đang đội nón lá", "Chọn kiểu tóc, hoặc đội nón lá"],
       campus: ["Khuôn viên có đài phun nước, xe cá viên chiên và xe trà tắc", "Xe cá viên chiên và trà tắc trong khuôn viên"],
@@ -113,8 +113,8 @@ const TEXT: Record<Lang, Text> = {
       ],
     },
     sport: {
-      soon: "coming soon",
-      text: "A 3D game you play in the browser, set in Đà Nẵng, Vietnam. It has badminton, table tennis and pickleball, plus the Dragon Bridge and a fish-ball cart. Badminton opens first.",
+      text: "A 3D game you play in the browser, set in Đà Nẵng, Vietnam, Dragon Bridge and fish-ball cart included. Badminton is open: singles or doubles against the computer. Table tennis and pickleball come later. The game itself is in Vietnamese.",
+      link: "Play badminton on EZ Sport",
       match: ["A singles badminton match against the computer in a sports hall, with the Dragon Bridge outside the windows", "Singles against the computer"],
       character: ["The screen for choosing a character’s hair and hat, with a conical hat on", "Pick a hairstyle, or wear a nón lá"],
       campus: ["The campus with a fountain, a fish-ball cart and a kumquat tea cart", "Fish balls and kumquat tea on campus"],
@@ -177,8 +177,9 @@ export function HomeView({ lang }: { lang: Lang }) {
       <section id="ez-sport" className="app">
         <div className="in">
           <header>
-            <h2>EZ Sport <small>{t.sport.soon}</small></h2>
+            <h2>EZ Sport</h2>
             <p>{t.sport.text}</p>
+            <a href={EZ_SPORT_URL} hrefLang="vi">{t.sport.link}</a>
           </header>
           <div className="shots">
             <figure>

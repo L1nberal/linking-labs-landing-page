@@ -5,8 +5,8 @@ export const SITE_TITLE = {
   en: "Linking Labs: vocabulary, PDF tools and wedding invites",
 };
 export const SITE_DESCRIPTION = {
-  vi: "Học từ vựng theo ngữ cảnh với Polyglot, chuyển PDF sang Word và tạo mã QR với Office Tools, chơi game EZ Sport, làm thiệp cưới online với Wedly.",
-  en: "Learn words in context with Polyglot, use free PDF, Word and QR tools, make online wedding invitations with Wedly, and meet EZ Sport, a 3D badminton game.",
+  vi: "Học từ vựng theo ngữ cảnh với Polyglot, chuyển PDF sang Word và tạo mã QR với Office Tools, chơi cầu lông 3D trên trình duyệt với EZ Sport, làm thiệp cưới online với Wedly.",
+  en: "Learn words in context with Polyglot, use free PDF, Word and QR tools, make online wedding invitations with Wedly, and play EZ Sport, a 3D badminton game.",
 };
 
 /** Who runs the site, as named in the privacy policy. */
@@ -24,11 +24,14 @@ export const POLYGLOT_EN_URL = "https://polyglotta.linking-labs.site/en";
 export const OFFICE_TOOLS_URL = "https://office-tools.linking-labs.site/vi";
 /** Office Tools serves English at its root; it has no /en. */
 export const OFFICE_TOOLS_EN_URL = "https://office-tools.linking-labs.site";
+/** The game has one address; its interface is Vietnamese only. */
+export const EZ_SPORT_URL = "https://ez-sport.linking-labs.site";
 
 /** Public apps for the footer, in the order they appear on the home page. */
 export const PRODUCTS = [
   { name: "Polyglot", vi: POLYGLOT_URL, en: POLYGLOT_EN_URL },
   { name: "Office Tools", vi: OFFICE_TOOLS_URL, en: OFFICE_TOOLS_EN_URL },
+  { name: "EZ Sport", vi: EZ_SPORT_URL, en: EZ_SPORT_URL },
   { name: "Wedly", vi: WEDLY_URL, en: `${WEDLY_URL}/en` },
 ];
 
