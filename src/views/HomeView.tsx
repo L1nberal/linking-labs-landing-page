@@ -14,7 +14,7 @@ const jsonLd = (lang: Lang) => ({
 const TEXT = {
   vi: {
     title: "Mấy trang web nhỏ, tiện và được việc.",
-    hello: "Tụi mình làm mấy trang web nhỏ cho những việc hay gặp. Mở trình duyệt là dùng, không phải cài gì.",
+    hello: "Mình làm mấy trang web nhỏ cho những việc hay gặp. Mở trình duyệt là dùng, không phải cài gì.",
     text: "Đổi file PDF và Word, tạo mã QR, tách nền ảnh. Miễn phí, không bắt đăng ký, không đóng dấu lên file. Đổi xong là file bị xóa.",
     url: OFFICE_TOOLS_URL,
     link: "Mở Office Tools",
@@ -27,12 +27,12 @@ const TEXT = {
       { from: "Link, Wi-Fi, danh thiếp", to: "mã QR", path: "tao-ma-qr" },
       { from: "Ảnh chụp", to: "ảnh tách nền", path: "tach-nen-anh" },
     ],
-    soon: { title: "Sắp ra mắt", text: "Còn thêm mấy trang nữa, tụi mình đang làm." },
-    last: "Gặp lỗi, muốn góp ý, hay có việc gì cứ phải làm tay mãi? Viết cho tụi mình:",
+    soon: { title: "Sắp ra mắt", text: "Còn thêm mấy trang nữa, mình đang làm." },
+    last: "Gặp lỗi, muốn góp ý, hay có việc gì cứ phải làm tay mãi? Viết cho mình:",
   },
   en: {
     title: "Small, handy websites that get the job done.",
-    hello: "We make small websites for everyday jobs. They run in your browser, with nothing to install.",
+    hello: "I make small websites for everyday jobs. They run in your browser, with nothing to install.",
     text: "Convert PDF and Word files, make QR codes and remove photo backgrounds. It’s free, with no sign-up and no watermark. Your file is deleted once it’s converted.",
     url: OFFICE_TOOLS_EN_URL,
     link: "Open Office Tools",
@@ -46,7 +46,7 @@ const TEXT = {
       { from: "Photo", to: "cut-out", path: "remove-background" },
     ],
     soon: { title: "Coming soon", text: "More small websites are on the way." },
-    last: "Found a bug, have an idea, or stuck doing some chore by hand? Write to us:",
+    last: "Found a bug, have an idea, or stuck doing some chore by hand? Write to me:",
   },
 };
 

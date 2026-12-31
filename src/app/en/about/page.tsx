@@ -18,7 +18,7 @@ export default function AboutPage() {
         image backgrounds. It’s free and needs no account.
       </p>
       <p>More websites are coming soon.</p>
-      <p>If you spot a mistake, <Link href="/en/contact">write to us</Link>.</p>
+      <p>If you spot a mistake, <Link href="/en/contact">write to me</Link>.</p>
     </TextPage>
   );
 }

@@ -13,7 +13,7 @@ export default function AboutPage() {
         không cần tài khoản.
       </p>
       <p>Mấy trang khác sắp ra mắt.</p>
-      <p>Thấy chỗ nào sai thì <Link href="/contact">viết cho tụi mình</Link>.</p>
+      <p>Thấy chỗ nào sai thì <Link href="/contact">viết cho mình</Link>.</p>
     </TextPage>
   );
 }
