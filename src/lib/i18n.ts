@@ -29,9 +29,9 @@ export function languages(page: Record<Lang, string>, base = "") {
   return { vi: base + page.vi, en: base + page.en, "x-default": base + page.en };
 }
 
-const OG = {
-  vi: { url: "/opengraph-image.png", alt: "Linking Labs: thiệp cưới, thẻ từ vựng, tài liệu kèm mã QR và vợt cầu lông nối nhau bằng một sợi chỉ đỏ" },
-  en: { url: "/opengraph-image-en.png", alt: "Linking Labs: a wedding invitation, word cards, documents with a QR code and a badminton racket on one red thread" },
+const OG_ALT = {
+  vi: "Linking Labs: file PDF, file Word, mã QR và ảnh tách nền treo trên một sợi chỉ đỏ",
+  en: "Linking Labs: a PDF, a Word file, a QR code and a cut-out photo hanging from one red thread",
 };
 
 /** Title, description, canonical, hreflang and share card of one page. */
@@ -43,7 +43,7 @@ export function pageMeta(lang: Lang, path: string, title: Metadata["title"], des
     siteName: SITE_NAME,
     locale: lang === "vi" ? "vi_VN" : "en_US",
     alternateLocale: lang === "vi" ? "en_US" : "vi_VN",
-    images: [{ ...OG[lang], width: 1200, height: 630 }],
+    images: [{ url: "/opengraph-image.png", alt: OG_ALT[lang], width: 1200, height: 630 }],
   };
   return {
     // Article titles go without the site name, so search results show them whole.

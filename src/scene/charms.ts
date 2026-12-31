@@ -7,7 +7,7 @@ const ROPE = 44;
 const SEGMENTS = 120;
 const SIDES = 7;
 const GRAVITY = 12;
-/** Position along the rope and string length of each charm, in product order. */
+/** Position along the rope and string length of each charm, from left to right. */
 const HANG = [
   { at: 0.17, drop: 0.6 },
   { at: 0.4, drop: 0.24 },
@@ -67,7 +67,7 @@ class Cord {
   }
 }
 
-/** Four small charms, one per product, hanging from a red cord that swings. */
+/** Four small charms, one per kind of file, hanging from a red cord that swings. */
 export function createCharms(make: MakeCanvas, fontFamily = "sans-serif") {
   const scene = new THREE.Scene();
   const camera = new THREE.OrthographicCamera(0, 1, 0, -1, -20, 20);
