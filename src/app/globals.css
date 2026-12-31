@@ -37,6 +37,7 @@ nav a:hover{text-decoration:underline}
 .app a:hover{color:inherit;text-decoration-thickness:4px}
 .app :focus-visible{outline-color:currentColor}
 #office-tools{--bg:#ffc933}
+.soon{--bg:#cfe5f0}
 .last{--bg:#c81e2b;--fg:#fff}
 .app header{display:grid;gap:10px;justify-items:start;max-width:34rem}
 .app h2{font:700 clamp(1.9rem,3.2vw,2.7rem)/1.15 var(--display)}

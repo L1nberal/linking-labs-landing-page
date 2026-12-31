@@ -13,9 +13,9 @@ const jsonLd = (lang: Lang) => ({
 
 const TEXT = {
   vi: {
-    title: "Đổi file, tạo mã QR, tách nền ảnh. Mở web là dùng.",
-    hello: "Office Tools gom mấy việc văn phòng hay gặp vào một chỗ. Miễn phí, không bắt đăng ký, không đóng dấu lên file.",
-    text: "Chọn việc cần làm, đưa file lên rồi tải kết quả về. Đổi xong là file bị xóa.",
+    title: "Mấy trang web nhỏ, tiện và được việc.",
+    hello: "Tụi mình làm mấy trang web nhỏ cho những việc hay gặp. Mở trình duyệt là dùng, không phải cài gì.",
+    text: "Đổi file PDF và Word, tạo mã QR, tách nền ảnh. Miễn phí, không bắt đăng ký, không đóng dấu lên file. Đổi xong là file bị xóa.",
     url: OFFICE_TOOLS_URL,
     link: "Mở Office Tools",
     to: "sang",
@@ -27,12 +27,13 @@ const TEXT = {
       { from: "Link, Wi-Fi, danh thiếp", to: "mã QR", path: "tao-ma-qr" },
       { from: "Ảnh chụp", to: "ảnh tách nền", path: "tach-nen-anh" },
     ],
+    soon: { title: "Sắp ra mắt", text: "Còn thêm mấy trang nữa, tụi mình đang làm." },
     last: "Gặp lỗi, muốn góp ý, hay có việc gì cứ phải làm tay mãi? Viết cho tụi mình:",
   },
   en: {
-    title: "Convert files, make QR codes, cut out photos. Right in your browser.",
-    hello: "Office Tools puts everyday file jobs in one place. It’s free, with no sign-up and no watermark.",
-    text: "Pick a job, add your file and download the result. Your file is deleted once it’s converted.",
+    title: "Small, handy websites that get the job done.",
+    hello: "We make small websites for everyday jobs. They run in your browser, with nothing to install.",
+    text: "Convert PDF and Word files, make QR codes and remove photo backgrounds. It’s free, with no sign-up and no watermark. Your file is deleted once it’s converted.",
     url: OFFICE_TOOLS_EN_URL,
     link: "Open Office Tools",
     to: "to",
@@ -44,6 +45,7 @@ const TEXT = {
       { from: "Link, Wi-Fi, contact card", to: "QR code", path: "qr-code-generator" },
       { from: "Photo", to: "cut-out", path: "remove-background" },
     ],
+    soon: { title: "Coming soon", text: "More small websites are on the way." },
     last: "Found a bug, have an idea, or stuck doing some chore by hand? Write to us:",
   },
 };
@@ -76,6 +78,15 @@ export function HomeView({ lang }: { lang: Lang }) {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section className="app soon">
+        <div className="in">
+          <header>
+            <h2>{t.soon.title}</h2>
+            <p>{t.soon.text}</p>
+          </header>
         </div>
       </section>
 

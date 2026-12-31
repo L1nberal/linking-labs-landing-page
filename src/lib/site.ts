@@ -5,8 +5,8 @@ export const SITE_TITLE = {
   en: "Linking Labs: free PDF, Word, QR code and photo tools",
 };
 export const SITE_DESCRIPTION = {
-  vi: "Office Tools của Linking Labs: chuyển PDF sang Word, Word sang PDF, đổi Markdown, tạo mã QR, tách nền ảnh online miễn phí. Không cần đăng ký.",
-  en: "Office Tools by Linking Labs: convert PDF, Word and Markdown files, make QR codes and remove photo backgrounds online for free. No sign-up.",
+  vi: "Mấy trang web nhỏ, tiện và được việc. Có Office Tools để chuyển PDF sang Word, Word sang PDF, tạo mã QR và tách nền ảnh online miễn phí.",
+  en: "Small, handy websites from Linking Labs. Start with Office Tools: convert PDF and Word files, make QR codes and remove photo backgrounds for free.",
 };
 
 /** Who runs the site, as named in the privacy policy. */
