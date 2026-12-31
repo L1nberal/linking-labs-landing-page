@@ -17,11 +17,6 @@ export default function AboutPage() {
         <a href={OFFICE_TOOLS_EN_URL}>Office Tools</a> converts PDF, Word and Markdown files, makes QR codes and removes
         image backgrounds. It’s free and needs no account.
       </p>
-      <h2>About the articles</h2>
-      <p>
-        Some <Link href="/en/blog">articles</Link> mention Wedly, Polyglot and Office Tools because we make them. The
-        advice works with other tools too.
-      </p>
       <p>If you spot a mistake, <Link href="/en/contact">write to us</Link>.</p>
     </TextPage>
   );

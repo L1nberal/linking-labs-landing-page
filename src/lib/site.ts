@@ -18,7 +18,7 @@ export const ADSENSE_CLIENT = "ca-pub-2632363485782050";
 export const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || null;
 export const PRIVACY_UPDATED = "2026-12-26";
 
-/** Wedly and Polyglot are no longer promoted here; the articles and the privacy page still name them. */
+/** Wedly and Polyglot are no longer promoted here; only the privacy page still names them. */
 export const WEDLY_URL = "https://wedly.linking-labs.site";
 export const POLYGLOT_URL = "https://polyglotta.linking-labs.site/vi";
 export const POLYGLOT_EN_URL = "https://polyglotta.linking-labs.site/en";

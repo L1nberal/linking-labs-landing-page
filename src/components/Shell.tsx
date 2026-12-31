@@ -26,11 +26,11 @@ export const viewport: Viewport = { themeColor: "#ffffff" };
 const TEXT = {
   vi: {
     skip: "Bỏ qua đến nội dung", main: "Điều hướng chính", foot: "Chân trang", home: "/", base: "",
-    tools: "Công cụ", blog: "Bài viết", about: "Giới thiệu", contact: "Liên hệ", privacy: "Quyền riêng tư",
+    tools: "Công cụ", about: "Giới thiệu", contact: "Liên hệ", privacy: "Quyền riêng tư",
   },
   en: {
     skip: "Skip to content", main: "Main", foot: "Footer", home: "/en", base: "/en",
-    tools: "Tools", blog: "Articles", about: "About", contact: "Contact", privacy: "Privacy",
+    tools: "Tools", about: "About", contact: "Contact", privacy: "Privacy",
   },
 };
 
@@ -74,7 +74,6 @@ export function Shell({ lang, children }: { lang: Lang; children: React.ReactNod
             <nav aria-label={t.foot}>
               <ul>
                 <li><a href={lang === "vi" ? OFFICE_TOOLS_URL : OFFICE_TOOLS_EN_URL}>Office Tools</a></li>
-                <li><Link href={`${t.base}/blog`}>{t.blog}</Link></li>
                 <li><Link href={`${t.base}/privacy`}>{t.privacy}</Link></li>
                 <li><Link href={`${t.base}/contact`}>{t.contact}</Link></li>
               </ul>

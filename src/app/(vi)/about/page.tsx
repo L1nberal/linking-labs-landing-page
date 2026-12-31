@@ -12,11 +12,6 @@ export default function AboutPage() {
         <a href={OFFICE_TOOLS_URL}>Office Tools</a> để đổi file PDF, Word, Markdown, tạo mã QR và tách nền ảnh. Miễn phí,
         không cần tài khoản.
       </p>
-      <h2>Về các bài viết</h2>
-      <p>
-        Một số <Link href="/blog">bài viết</Link> có nhắc tới Wedly và Polyglot vì đó là đồ nhà làm. Cách làm trong bài vẫn
-        dùng được với công cụ khác.
-      </p>
       <p>Thấy chỗ nào sai thì <Link href="/contact">viết cho tụi mình</Link>.</p>
     </TextPage>
   );

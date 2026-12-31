@@ -3,21 +3,10 @@ import { SITE_NAME, SITE_URL } from "./site.ts";
 
 export type Lang = "vi" | "en";
 
-/** Vietnamese article slug to its English counterpart. Every article needs a line here. */
-export const POST_SLUGS: Record<string, string> = {
-  "ghi-gi-tren-thiep-cuoi": "vietnamese-wedding-invitation-wording",
-  "thiep-cuoi-online-hay-thiep-in": "digital-vs-paper-wedding-invitations",
-  "ma-qr-tren-thiep-cuoi": "qr-code-on-wedding-invitation",
-  "hoc-tu-vung-theo-ngu-canh": "learn-vocabulary-in-context",
-  "lap-lai-ngat-quang": "spaced-repetition-schedule",
-  "hoc-ngoai-ngu-qua-phu-de-youtube": "learn-a-language-with-youtube-subtitles",
-};
-
 /** Every page as its Vietnamese and English address. */
 export const PAGES: Record<Lang, string>[] = [
   { vi: "/", en: "/en" },
-  ...["/blog", "/about", "/contact", "/privacy"].map((path) => ({ vi: path, en: `/en${path}` })),
-  ...Object.entries(POST_SLUGS).map(([vi, en]) => ({ vi: `/blog/${vi}`, en: `/en/blog/${en}` })),
+  ...["/about", "/contact", "/privacy"].map((path) => ({ vi: path, en: `/en${path}` })),
 ];
 
 /** The same page in both languages; an unknown address leads to the home pages. */
@@ -35,7 +24,7 @@ const OG_ALT = {
 };
 
 /** Title, description, canonical, hreflang and share card of one page. */
-export function pageMeta(lang: Lang, path: string, title: Metadata["title"], description: string, published?: string): Metadata {
+export function pageMeta(lang: Lang, path: string, title: Metadata["title"], description: string): Metadata {
   const shared = {
     title: typeof title === "string" ? title : undefined,
     description,
@@ -46,11 +35,10 @@ export function pageMeta(lang: Lang, path: string, title: Metadata["title"], des
     images: [{ url: "/opengraph-image.png", alt: OG_ALT[lang], width: 1200, height: 630 }],
   };
   return {
-    // Article titles go without the site name, so search results show them whole.
-    title: published && typeof title === "string" ? { absolute: title } : title,
+    title,
     description,
     alternates: { canonical: path, languages: languages(findPage(path)) },
-    openGraph: published ? { ...shared, type: "article", publishedTime: published } : { ...shared, type: "website" },
+    openGraph: { ...shared, type: "website" },
   };
 }
 

@@ -18,7 +18,6 @@ export default function ContactPage() {
       <ul>
         <li><strong>Bugs:</strong> tell us which app you were using, the link to the page, and what you clicked just before.</li>
         <li><strong>Data requests:</strong> tell us whether you want to see, correct or delete your data, and write from the email you sign in with.</li>
-        <li><strong>Mistakes in an article:</strong> send the title and the sentence that needs fixing.</li>
       </ul>
       <p>Don’t send passwords or verification codes by email. We never ask for them.</p>
       <p>Our <Link href="/en/privacy">privacy policy</Link> explains how we use what you send.</p>

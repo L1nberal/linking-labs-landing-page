@@ -53,13 +53,6 @@ nav a:hover{text-decoration:underline}
 /* Inner pages */
 .intro{padding-bottom:0}
 .lead{margin-top:14px;font-size:1.15rem;max-width:42rem}
-.head{margin-bottom:12px}
-.posts{list-style:none;margin:0;padding:0}
-.posts li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:6px 40px;padding:22px 0;border-top:1px solid var(--rule)}
-.posts h2,.posts h3{font-size:1.2rem}
-.posts a{text-decoration:none}
-.posts a:hover{text-decoration:underline}
-.meta{font-size:.95rem;color:var(--soft)}
 .prose{max-width:42rem}
 .prose>*+*{margin-top:1.1em}
 .prose h2{margin-top:1.9em}
@@ -75,7 +68,7 @@ nav a:hover{text-decoration:underline}
 
 @media(max-width:760px){
 .charms{height:225px}
-.hello .in,.split,.posts li{grid-template-columns:minmax(0,1fr)}
+.hello .in,.split{grid-template-columns:minmax(0,1fr)}
 nav ul{gap:0 18px}
 .top nav{order:1;width:100%;margin-left:0}
 }
