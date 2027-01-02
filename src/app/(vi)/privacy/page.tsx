@@ -1,7 +1,7 @@
 import { ContactEmail } from "@/components/ContactEmail";
 import { TextPage } from "@/components/TextPage";
 import { pageMeta } from "@/lib/i18n";
-import { formatDate, GA_ID, OFFICE_TOOLS_URL, OPERATOR, POLYGLOT_URL, PRIVACY_UPDATED, WEDLY_URL } from "@/lib/site";
+import { formatDate, GA_ID, OFFICE_TOOLS_URL, OPERATOR, PRIVACY_UPDATED } from "@/lib/site";
 
 export const metadata = pageMeta("vi", "/privacy", "Chính sách quyền riêng tư", "Trang linking-labs.site xử lý dữ liệu gì, để làm gì và bạn có những quyền nào.");
 
@@ -40,10 +40,10 @@ export default function PrivacyPage() {
         theo pháp luật Việt Nam. Chỉ cần gửi email cho {OPERATOR}: <ContactEmail />
       </p>
 
-      <h2>Các trang khác</h2>
+      <h2>Office Tools</h2>
       <p>
-        Mỗi trang có chính sách riêng: <a href={`${OFFICE_TOOLS_URL}/quyen-rieng-tu`}>Office Tools</a>,{" "}
-        <a href={`${WEDLY_URL}/bao-mat`}>Wedly</a> và <a href={`${POLYGLOT_URL}/privacy`}>Polyglot</a>.
+        Office Tools có <a href={`${OFFICE_TOOLS_URL}/quyen-rieng-tu`}>chính sách riêng</a>, nói rõ file của bạn được xử lý
+        thế nào.
       </p>
     </TextPage>
   );

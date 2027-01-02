@@ -1,7 +1,7 @@
 import { ContactEmail } from "@/components/ContactEmail";
 import { TextPage } from "@/components/TextPage";
 import { pageMeta } from "@/lib/i18n";
-import { formatDate, GA_ID, OFFICE_TOOLS_EN_URL, OPERATOR, POLYGLOT_EN_URL, PRIVACY_UPDATED, WEDLY_URL } from "@/lib/site";
+import { formatDate, GA_ID, OFFICE_TOOLS_EN_URL, OPERATOR, PRIVACY_UPDATED } from "@/lib/site";
 
 export const metadata = pageMeta(
   "en",
@@ -46,11 +46,10 @@ export default function PrivacyPage() {
         complaint under Vietnamese law. Just email {OPERATOR}: <ContactEmail lang="en" />
       </p>
 
-      <h2>Other sites</h2>
+      <h2>Office Tools</h2>
       <p>
-        Each site has its own policy: <a href={`${OFFICE_TOOLS_EN_URL}/privacy`}>Office Tools</a>,{" "}
-        <a href={`${WEDLY_URL}/bao-mat`} hrefLang="vi">Wedly (in Vietnamese)</a> and{" "}
-        <a href={`${POLYGLOT_EN_URL}/privacy`}>Polyglot</a>.
+        Office Tools has <a href={`${OFFICE_TOOLS_EN_URL}/privacy`}>its own policy</a>, which explains how your files are
+        handled.
       </p>
     </TextPage>
   );
