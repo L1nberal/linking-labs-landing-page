@@ -16,7 +16,7 @@ export const CONTACT_EMAIL: string | null = "tranlinh1542k@gmail.com";
 
 export const ADSENSE_CLIENT = "ca-pub-2632363485782050";
 export const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || null;
-export const PRIVACY_UPDATED = "2026-12-26";
+export const PRIVACY_UPDATED = "2027-01-02";
 
 /** Wedly and Polyglot are no longer promoted here; only the privacy page still names them. */
 export const WEDLY_URL = "https://wedly.linking-labs.site";

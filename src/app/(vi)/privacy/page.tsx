@@ -12,60 +12,39 @@ export default function PrivacyPage() {
       title="Chính sách quyền riêng tư"
       lead={`Áp dụng cho trang linking-labs.site, do ${OPERATOR} vận hành. Cập nhật lần cuối: ${formatDate(PRIVACY_UPDATED)}.`}
     >
-      <p>
-        Mỗi ứng dụng có chính sách riêng, vì các ứng dụng xử lý nhiều dữ liệu hơn trang này:{" "}
-        <a href={`${WEDLY_URL}/bao-mat`}>Wedly</a>, <a href={`${POLYGLOT_URL}/privacy`}>Polyglot</a> và{" "}
-        <a href={`${OFFICE_TOOLS_URL}/quyen-rieng-tu`}>Office Tools</a>.
-      </p>
-
-      <h2>Dữ liệu được xử lý</h2>
+      <h2>Trang này nhận dữ liệu gì</h2>
       <ul>
         <li>
-          <strong>Dữ liệu kỹ thuật khi mở trang.</strong> Nhà cung cấp máy chủ (Vercel) nhận địa chỉ IP, loại trình
-          duyệt và trang bạn mở, để gửi trang về cho bạn và chống tấn công.
+          <strong>Khi bạn mở trang:</strong> Vercel, nơi đặt máy chủ, nhận địa chỉ IP, loại trình duyệt và trang bạn mở
+          để gửi trang về cho bạn và chống tấn công.
         </li>
-        <li>
-          <strong>Email bạn gửi.</strong> Chúng tôi dùng địa chỉ và nội dung email để trả lời và xử lý yêu cầu của bạn.
-        </li>
+        <li><strong>Khi bạn gửi email:</strong> mình dùng địa chỉ và nội dung email để trả lời bạn.</li>
         {GA_ID && (
           <li>
-            <strong>Thống kê truy cập, chỉ khi bạn đồng ý.</strong> Google Analytics đặt cookie và nhận trang bạn xem,
-            loại thiết bị và vị trí gần đúng. Lựa chọn của bạn được lưu trong trình duyệt.
+            <strong>Khi bạn đồng ý thống kê:</strong> Google Analytics dùng cookie để ghi trang bạn xem, loại thiết bị và
+            vị trí gần đúng. Muốn đổi ý, bấm “Đổi lựa chọn thống kê” ở cuối trang.
           </li>
         )}
       </ul>
-      <p>Trang này không có tài khoản, không có biểu mẫu và hiện không hiển thị quảng cáo.</p>
 
-      {GA_ID && (
-        <>
-          <h2>Thay đổi lựa chọn thống kê</h2>
-          <p>
-            Bạn có thể bấm “Đổi lựa chọn thống kê” ở cuối trang bất cứ lúc nào. Khi đó, cookie thống kê của trang này
-            bị xóa và chúng tôi sẽ hỏi lại bạn.
-          </p>
-        </>
-      )}
-
-      <h2>Chia sẻ và chuyển ra nước ngoài</h2>
+      <h2>Dữ liệu được giữ và chia sẻ thế nào</h2>
       <p>
-        Chúng tôi không bán dữ liệu cá nhân. Các nhà cung cấp nêu trên có thể xử lý dữ liệu trên máy chủ ở ngoài Việt
-        Nam. Chúng tôi cũng có thể phải cung cấp dữ liệu khi cơ quan có thẩm quyền yêu cầu theo pháp luật.
-      </p>
-
-      <h2>Thời gian lưu</h2>
-      <p>
-        Email được giữ đến khi xử lý xong yêu cầu, hoặc lâu hơn nếu pháp luật đòi hỏi. Dữ liệu kỹ thuật
-        {GA_ID ? " và thống kê được lưu" : " được lưu"} theo thời hạn của nhà cung cấp.
+        Mình không bán dữ liệu của bạn, và chỉ cung cấp cho cơ quan có thẩm quyền khi pháp luật yêu cầu. Email được giữ
+        đến khi xong việc, hoặc lâu hơn nếu pháp luật đòi hỏi. Phần còn lại do {GA_ID ? "Vercel và Google" : "Vercel"} lưu
+        theo thời hạn của họ, có thể trên máy chủ ở nước ngoài.
       </p>
 
       <h2>Quyền của bạn</h2>
       <p>
-        Bạn có thể yêu cầu xem, sửa, xóa hoặc hạn chế xử lý dữ liệu của mình, rút lại sự đồng ý, phản đối việc xử lý và
-        khiếu nại theo pháp luật Việt Nam. Hãy gửi yêu cầu đến email bên dưới.
+        Bạn có thể xem, sửa, xóa dữ liệu của mình, hạn chế hoặc phản đối việc dùng dữ liệu, rút lại sự đồng ý và khiếu nại
+        theo pháp luật Việt Nam. Chỉ cần gửi email cho {OPERATOR}: <ContactEmail />
       </p>
 
-      <h2>Liên hệ</h2>
-      <p>{OPERATOR}: <ContactEmail /></p>
+      <h2>Các trang khác</h2>
+      <p>
+        Mỗi trang có chính sách riêng: <a href={`${OFFICE_TOOLS_URL}/quyen-rieng-tu`}>Office Tools</a>,{" "}
+        <a href={`${WEDLY_URL}/bao-mat`}>Wedly</a> và <a href={`${POLYGLOT_URL}/privacy`}>Polyglot</a>.
+      </p>
     </TextPage>
   );
 }
